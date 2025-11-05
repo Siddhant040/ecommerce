@@ -81,4 +81,16 @@
   .hidden {
     display: none;
   }
+  div button {
+    background-color: #d32f2f;
+    border: none;
+    padding: 2px;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  div button:hover {
+    background-color: #b71c1c;
+  }
   

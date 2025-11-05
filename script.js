@@ -52,9 +52,20 @@ document.addEventListener("DOMContentLoaded", (e) => {
                 const cartitemss = document.createElement("div")
                 cartitemss.innerHTML = `
                     ${item.name}-$${item.price.toFixed(2)}
+                    <button class="delete-btn">delete</button>`
+                    const deletebtn = cartitemss.querySelector(".delete-btn")
+                    deletebtn.addEventListener("click", () => {
+                        event.stopPropagation(); // (optional) prevent bubbling
+                        cart.splice(index, 1); // remove item from array
+                        rendercard(); // re-render the cart
+                        
+                        
+                    })
+                    
 
-                    `
+                    
                 items.appendChild(cartitemss)
+                
             })
 
 
